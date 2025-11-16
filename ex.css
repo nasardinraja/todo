@@ -1,0 +1,76 @@
+body{
+    display: inline;
+    text-align: center;
+    margin: 10px 0;
+    gap:10px;
+    background-color: bisque;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+ul{
+    display: block;
+    justify-content: center;
+    list-style: none;
+    
+}
+input{
+    height: 20%;
+    background-color: aqua;
+    border-radius: 20px;
+    width: 20%;
+    color: green ;
+    padding: 10px;
+
+    border: none;
+    }
+    button{
+        border: none;
+        background-color: aquamarine;
+        border-radius: 20px;
+        padding: 6px;
+        margin: 10px 10px;
+        cursor: pointer;
+    }
+    h1{
+        text-align: center;
+        color:red;
+        
+    }
+    input:focus{
+        background-color: aliceblue;
+        outline: none;
+    }
+   
+  .task {
+    margin: 10px 0px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+    border-radius: 20px;
+    width: 80%;
+}
+
+
+
+.status {
+    width: 50px;
+    height: 50px;
+    background: #28c76f;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.task.done {
+  background: green;
+}
+.task.pending {
+  background: orange;
+}
+.remove{
+    position: relative;
+    left: 50%;
+    
+    
+}
